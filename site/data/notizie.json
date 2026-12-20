@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-20T00:17:35.590613+00:00",
+ "aggiornato": "2026-12-20T00:34:04.654837+00:00",
  "modalita": "dal_vivo",
  "paesi_nomi": {
   "US": "Stati Uniti",
@@ -181768,7 +181768,7 @@
   }
  ],
  "dati": {
-  "articoli_analizzati": 32691,
+  "articoli_analizzati": 32625,
   "storie": 400,
   "paesi_coperti": 95,
   "fonti_diverse": 261,
@@ -181776,47 +181776,42 @@
    [
     "AR",
     "Argentina",
-    4413
+    4408
    ],
    [
     "BR",
     "Brasile",
-    3448
+    3433
    ],
    [
     "DE",
     "Germania",
-    2940
+    2939
    ],
    [
     "FR",
     "Francia",
-    2288
+    2287
    ],
    [
     "IT",
     "Italia",
-    2092
+    2095
    ],
    [
     "US",
     "Stati Uniti",
-    1777
+    1773
    ],
    [
     "ES",
     "Spagna",
-    1199
+    1193
    ],
    [
     "GB",
     "Regno Unito",
-    1078
-   ],
-   [
-    "IN",
-    "India",
-    888
+    1081
    ],
    [
     "PY",
@@ -181824,44 +181819,49 @@
     888
    ],
    [
+    "IN",
+    "India",
+    877
+   ],
+   [
     "NG",
     "Nigeria",
-    850
+    845
    ],
    [
     "AU",
     "Australia",
-    575
+    572
    ],
    [
     "CO",
     "Colombia",
-    467
+    466
    ],
    [
     "PH",
     "Filippine",
-    461
+    460
    ],
    [
     "EC",
     "Ecuador",
-    379
+    382
    ],
    [
     "MX",
     "Messico",
-    362
+    358
    ],
    [
     "PT",
     "Portogallo",
-    345
+    342
    ],
    [
     "SG",
     "Singapore",
-    324
+    323
    ],
    [
     "RS",
@@ -181902,27 +181902,27 @@
   "per_lingua": [
    [
     "en",
-    11856
+    11826
    ],
    [
     "es",
-    7656
+    7638
    ],
    [
     "pt",
-    3793
+    3775
    ],
    [
     "de",
-    3170
+    3168
    ],
    [
     "fr",
-    2540
+    2539
    ],
    [
     "it",
-    1940
+    1943
    ],
    [
     "nl",
@@ -181952,19 +181952,19 @@
   "per_categoria": [
    [
     "Altro",
-    182
+    183
    ],
    [
     "Politica",
-    72
+    71
    ],
    [
     "Esteri e conflitti",
-    42
+    43
    ],
    [
     "Cronaca",
-    35
+    34
    ],
    [
     "Sport",
@@ -181972,29 +181972,29 @@
    ],
    [
     "Società",
-    20
+    21
    ],
    [
     "Tecnologia e crypto",
-    12
+    11
    ],
    [
     "Economia",
-    9
+    10
    ],
    [
     "Clima e ambiente",
-    7
+    6
    ]
   ],
   "fonti_top": [
    [
     "Infobae",
-    3385
+    3370
    ],
    [
     "G1",
-    2011
+    2003
    ],
    [
     "ABC Color",
@@ -182002,35 +182002,35 @@
    ],
    [
     "Die Zeit",
-    659
+    658
    ],
    [
     "New York Post",
-    648
+    649
    ],
    [
     "O Globo",
-    549
+    548
    ],
    [
     "BFMTV",
-    526
+    525
    ],
    [
     "La Nación",
-    480
+    483
    ],
    [
     "Times of India",
-    480
-   ],
-   [
-    "Punch",
-    438
+    475
    ],
    [
     "Der Tagesspiegel",
     438
+   ],
+   [
+    "Punch",
+    435
    ],
    [
     "Semana",
@@ -182040,99 +182040,99 @@
   "per_ora": [
    [
     23,
-    365
+    339
    ],
    [
     22,
-    289
+    281
    ],
    [
     21,
-    344
+    324
    ],
    [
     20,
-    398
+    520
    ],
    [
     19,
-    672
+    645
    ],
    [
     18,
-    545
+    499
    ],
    [
     17,
-    476
+    508
    ],
    [
     16,
-    488
+    475
    ],
    [
     15,
-    490
+    509
    ],
    [
     14,
-    541
+    550
    ],
    [
     13,
-    685
+    704
    ],
    [
     12,
-    643
+    640
    ],
    [
     11,
-    656
+    632
    ],
    [
     10,
-    638
+    718
    ],
    [
     9,
-    732
+    705
    ],
    [
     8,
-    660
+    664
    ],
    [
     7,
-    715
+    667
    ],
    [
     6,
-    618
+    630
    ],
    [
     5,
-    584
+    609
    ],
    [
     4,
-    642
+    580
    ],
    [
     3,
-    497
+    486
    ],
    [
     2,
-    472
+    447
    ],
    [
     1,
-    469
+    462
    ],
    [
     0,
-    419
+    413
    ]
   ],
   "approvate_non_sul_sito": {
@@ -182147,14 +182147,22 @@
  "errori_fonti": [
   "CBC News: HTTPSConnectionPool(host='www.cbc.ca', port=443): Read timed out. (read timeout=20)",
   "CoinDesk: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/",
+  "Record: HTTPSConnectionPool(host='www.record.pt', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.record.pt', port=443) at 0x7fee97aaab10>, 'Connection to www.record.pt timed out. (connect timeout=20)'))",
   "The East African: 404 Client Error: Not Found for url: https://www.theeastafrican.co.ke/rss.xml",
   "L'Obs: 404 Client Error: Not Found for url: https://www.nouvelobs.com/rss.xml",
+  "Telex: 403 Client Error: Forbidden for url: https://telex.hu/rss",
+  "Total Croatia News: HTTPSConnectionPool(host='total-croatia-news.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='total-croatia-news.com', port=443) at 0x7fee97a53e30>, 'Connection to total-croatia-news.com timed out. (connect timeout=20)'))",
   "The Slovenia Times: 403 Client Error: Forbidden for url: https://sloveniatimes.com/feed",
+  "LRT English: 403 Client Error: Forbidden for url: https://www.lrt.lt/en/news-in-english?rss",
+  "Daily Sabah: 403 Client Error: Forbidden for url: https://www.dailysabah.com/rssfeed/home",
   "Khmer Times: 403 Client Error: Forbidden for url: https://www.khmertimeskh.com/feed/",
+  "Myanmar Now: 403 Client Error: Forbidden for url: https://myanmar-now.org/en/feed/",
   "The Herald: 403 Client Error: Forbidden for url: https://www.heraldonline.co.zw/feed/",
+  "The EastAfrican Business: 404 Client Error: Not Found for url: https://www.businessdailyafrica.com/bd/rss.xml",
   "La Prensa (Panama): 403 Client Error: Forbidden for url: https://www.prensa.com/arc/outboundfeeds/rss/?outputType=xml",
   "GDELT moldova: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=sourcecountry:moldova&mode=artlist&format=json&maxrecords=40&sort=datedesc&timespan=6h",
-  "GDELT albania: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=sourcecountry:albania&mode=artlist&format=json&maxrecords=40&sort=datedesc&timespan=6h",
-  "GDELT bosniaandherzegovina: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=sourcecountry:bosniaandherzegovina&mode=artlist&format=json&maxrecords=40&sort=datedesc&timespan=6h"
+  "GDELT bosniaandherzegovina: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=sourcecountry:bosniaandherzegovina&mode=artlist&format=json&maxrecords=40&sort=datedesc&timespan=6h",
+  "GDELT macedonia: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=sourcecountry:macedonia&mode=artlist&format=json&maxrecords=40&sort=datedesc&timespan=6h",
+  "GDELT montenegro: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=sourcecountry:montenegro&mode=artlist&format=json&maxrecords=40&sort=datedesc&timespan=6h"
  ]
 }
