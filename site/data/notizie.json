@@ -181791,7 +181791,7 @@
    [
     "FR",
     "Francia",
-    1865
+    1867
    ],
    [
     "IT",
@@ -181851,7 +181851,7 @@
    [
     "PT",
     "Portogallo",
-    302
+    301
    ],
    [
     "EC",
@@ -181882,6 +181882,11 @@
     "PL",
     "Polonia",
     217
+   ],
+   [
+    "NZ",
+    "Nuova Zelanda",
+    199
    ],
    [
     "RS",
@@ -181984,7 +181989,7 @@
    ],
    [
     "Economia",
-    2
+    3
    ]
   ],
   "fonti_top": [
@@ -182026,7 +182031,7 @@
    ],
    [
     "L'Équipe",
-    334
+    335
    ],
    [
     "Globo Esporte",
@@ -182068,7 +182073,7 @@
    ],
    [
     16,
-    502
+    493
    ],
    [
     15,
@@ -182147,12 +182152,16 @@
  "errori_fonti": [
   "CBC News: HTTPSConnectionPool(host='www.cbc.ca', port=443): Read timed out. (read timeout=20)",
   "CoinDesk: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/",
+  "Record: HTTPSConnectionPool(host='www.record.pt', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.record.pt', port=443) at 0x7f59747659a0>, 'Connection to www.record.pt timed out. (connect timeout=20)'))",
+  "Ouest-France: 403 Client Error: Forbidden for url: https://www.ouest-france.fr/rss/une",
   "The East African: 404 Client Error: Not Found for url: https://www.theeastafrican.co.ke/rss.xml",
   "L'Obs: 404 Client Error: Not Found for url: https://www.nouvelobs.com/rss.xml",
   "Iceland Review: 520 Server Error: <none> for url: https://www.icelandreview.com/feed/",
   "Telex: 403 Client Error: Forbidden for url: https://telex.hu/rss",
   "The Slovenia Times: 403 Client Error: Forbidden for url: https://sloveniatimes.com/feed",
+  "LRT English: 403 Client Error: Forbidden for url: https://www.lrt.lt/en/news-in-english?rss",
   "Khmer Times: 403 Client Error: Forbidden for url: https://www.khmertimeskh.com/feed/",
+  "Myanmar Now: 403 Client Error: Forbidden for url: https://myanmar-now.org/en/feed/",
   "The Herald: 403 Client Error: Forbidden for url: https://www.heraldonline.co.zw/feed/",
   "La Prensa (Panama): 403 Client Error: Forbidden for url: https://www.prensa.com/arc/outboundfeeds/rss/?outputType=xml",
   "GDELT albania: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=sourcecountry:albania&mode=artlist&format=json&maxrecords=40&sort=datedesc&timespan=6h",
