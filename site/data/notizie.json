@@ -181811,7 +181811,7 @@
    [
     "GB",
     "Regno Unito",
-    1322
+    1323
    ],
    [
     "IN",
@@ -181841,12 +181841,12 @@
    [
     "CO",
     "Colombia",
-    434
+    437
    ],
    [
     "SG",
     "Singapore",
-    418
+    419
    ],
    [
     "MX",
@@ -181952,7 +181952,7 @@
   "per_categoria": [
    [
     "Altro",
-    194
+    192
    ],
    [
     "Politica",
@@ -181972,15 +181972,15 @@
    ],
    [
     "Sport",
-    11
+    10
    ],
    [
     "Società",
-    11
+    10
    ],
    [
     "Economia",
-    10
+    9
    ],
    [
     "Clima e ambiente",
@@ -182146,7 +182146,14 @@
  },
  "errori_fonti": [
   "CBC News: HTTPSConnectionPool(host='www.cbc.ca', port=443): Read timed out. (read timeout=20)",
+  "Dawn: 403 Client Error: Forbidden for url: https://www.dawn.com/feeds/home",
+  "NHK: 403 Client Error: Forbidden for url: https://www3.nhk.or.jp/rss/news/cat0.xml",
+  "Bangkok Post: 451 Client Error:  for url: https://www.bangkokpost.com/rss/data/topstories.xml",
+  "AllAfrica: HTTPSConnectionPool(host='allafrica.com', port=443): Max retries exceeded with url: /tools/headlines/rdf/latest/headlines.rdf (Caused by NewConnectionError(\"HTTPSConnection(host='allafrica.com', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
   "CoinDesk: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/",
+  "Record: HTTPSConnectionPool(host='www.record.pt', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.record.pt', port=443) at 0x7fd602c51220>, 'Connection to www.record.pt timed out. (connect timeout=20)'))",
+  "France Info: 403 Client Error: Forbidden for url: https://www.francetvinfo.fr/titres.rss",
+  "de Volkskrant: 403 Client Error: Forbidden for url: https://www.volkskrant.nl/voorpagina/rss.xml",
   "The East African: 404 Client Error: Not Found for url: https://www.theeastafrican.co.ke/rss.xml",
   "L'Obs: 404 Client Error: Not Found for url: https://www.nouvelobs.com/rss.xml",
   "The Slovenia Times: 403 Client Error: Forbidden for url: https://sloveniatimes.com/feed",
