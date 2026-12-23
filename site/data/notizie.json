@@ -181876,6 +181876,11 @@
    [
     "PL",
     "Polonia",
+    337
+   ],
+   [
+    "PT",
+    "Portogallo",
     336
    ],
    [
@@ -181930,7 +181935,7 @@
    ],
    [
     "pl",
-    331
+    332
    ],
    [
     "el",
@@ -181994,7 +181999,7 @@
    ],
    [
     "G1",
-    2130
+    2131
    ],
    [
     "ABC Color",
@@ -182034,7 +182039,7 @@
    ],
    [
     "Globo Esporte",
-    447
+    446
    ]
   ],
   "per_ora": [
@@ -182084,7 +182089,7 @@
    ],
    [
     12,
-    1018
+    1048
    ],
    [
     11,
@@ -182146,13 +182151,19 @@
  },
  "errori_fonti": [
   "CBC News: HTTPSConnectionPool(host='www.cbc.ca', port=443): Read timed out. (read timeout=20)",
+  "Rappler: 403 Client Error: Forbidden for url: https://www.rappler.com/feed/",
   "CoinDesk: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/",
+  "Record: HTTPSConnectionPool(host='www.record.pt', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.record.pt', port=443) at 0x7f58151bd730>, 'Connection to www.record.pt timed out. (connect timeout=20)'))",
   "The East African: 404 Client Error: Not Found for url: https://www.theeastafrican.co.ke/rss.xml",
   "L'Obs: 404 Client Error: Not Found for url: https://www.nouvelobs.com/rss.xml",
   "Telex: 403 Client Error: Forbidden for url: https://telex.hu/rss",
+  "Total Croatia News: HTTPSConnectionPool(host='total-croatia-news.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='total-croatia-news.com', port=443) at 0x7f58155c7110>, 'Connection to total-croatia-news.com timed out. (connect timeout=20)'))",
   "The Slovenia Times: 403 Client Error: Forbidden for url: https://sloveniatimes.com/feed",
+  "Daily Sabah: 403 Client Error: Forbidden for url: https://www.dailysabah.com/rssfeed/home",
   "Khmer Times: 403 Client Error: Forbidden for url: https://www.khmertimeskh.com/feed/",
+  "Myanmar Now: 403 Client Error: Forbidden for url: https://myanmar-now.org/en/feed/",
   "The Herald: 403 Client Error: Forbidden for url: https://www.heraldonline.co.zw/feed/",
+  "The EastAfrican Business: 404 Client Error: Not Found for url: https://www.businessdailyafrica.com/bd/rss.xml",
   "La Prensa (Panama): 403 Client Error: Forbidden for url: https://www.prensa.com/arc/outboundfeeds/rss/?outputType=xml",
   "GDELT afghanistan: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=sourcecountry:afghanistan&mode=artlist&format=json&maxrecords=40&sort=datedesc&timespan=6h",
   "GDELT syria: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=sourcecountry:syria&mode=artlist&format=json&maxrecords=40&sort=datedesc&timespan=6h",
